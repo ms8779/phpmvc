@@ -1,0 +1,17 @@
+{
+    "name": "ms8779/phpmvc",
+    "description": "A simple package provides mvc architecture for developing php application",
+    "type": "library",
+    "autoload": {
+        "psr-4": {
+            "Ms8779\\Phpmvc\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Muhammad Shaban",
+            "email": "ms8779i@gmail.com"
+        }
+    ],
+    "require": {}
+}
