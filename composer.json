@@ -3,6 +3,7 @@
     "description": "A simple package provides mvc architecture for developing php application",
     "type": "library",
 	"license": "MIT",
+	"minimum-stability": "dev",
     "autoload": {
         "psr-4": {
             "Ms8779\\Phpmvc\\": "src/"
